@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+cinematic-hook/out/
+cinematic-hook/dist/
+
+# Whisper.cpp binaries and model (too large for GitHub)
+cinematic-hook/whisper.cpp/
+cinematic-hook/whisper-bin-x64.zip
+
+# Environment files
+.env
+.claude/settings.local.json
+
+# OS files
+.DS_Store
